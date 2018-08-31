@@ -3,7 +3,7 @@
 
 * Diagrama de Caso de Uso
 * Detalhamento dos casos de Uso
- ** US1 - Criar conta
+ * US1 - Criar conta
 
 
 * Para visualizar o protótipo de telas do aplicativo clique [aqui](https://marvelapp.com/33gic76)
