@@ -2,6 +2,8 @@
 
 
 * Diagrama de Caso de Uso
+![Diagrama Relacionamento de Dependência](http://blogedsonbelem.com.br/blog/java/img/uml03.jpg)
+
 * Detalhamento dos casos de Uso
   * US1 - Criar conta
 
