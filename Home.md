@@ -2,7 +2,7 @@
 
 
 * Diagrama de Caso de Uso
-![Diagrama Relacionamento de Dependência](http://blogedsonbelem.com.br/blog/java/img/uml03.jpg)
+!(https://github.com/JEsidio/Dark-Side-Task-Manager/blob/master/Caso-de-Uso/UseCase.png)
 
 * Detalhamento dos casos de Uso
   * US1 - Criar conta
