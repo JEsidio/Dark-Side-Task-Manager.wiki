@@ -5,11 +5,10 @@
 * [Diagrama de Caso de Uso](https://github.com/JEsidio/Dark-Side-Task-Manager/wiki/UseCaseDiagram)
 
 * [Detalhamento dos casos de Uso](https://github.com/JEsidio/Dark-Side-Task-Manager/wiki/UseCasesDetails)
-  * Criar uma conta;
-  * Fazer login;
-  * Gerenciar tarefas;
-  * Concluír a tarefa;
-  * Excluir a tarefa.
+  * [Criar uma conta](https://github.com/JEsidio/Dark-Side-Task-Manager/wiki/UseCasesDetails#criar-uma-conta)
+  * [Fazer login](https://github.com/JEsidio/Dark-Side-Task-Manager/wiki/UseCasesDetails#fazer-login)
+  * [Gerenciar tarefas](https://github.com/JEsidio/Dark-Side-Task-Manager/wiki/UseCasesDetails#gerenciar-tarefas)
+  * [Concluír a tarefa](https://github.com/JEsidio/Dark-Side-Task-Manager/wiki/UseCasesDetails#concluir-tarefa)
+  * [Excluir a tarefa](https://github.com/JEsidio/Dark-Side-Task-Manager/wiki/UseCasesDetails#excluir-tarefa)
 
-* Sobre o protótipo de telas
-  * Para visualizar o protótipo de telas do aplicativo clique [**aqui**](https://marvelapp.com/33gic76)
+* [Protótipo de telas](https://github.com/JEsidio/Dark-Side-Task-Manager/wiki/Prototype)
